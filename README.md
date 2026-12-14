@@ -1,2 +1,0 @@
-# IPT-LAB
-LAB1
